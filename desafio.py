@@ -1,5 +1,5 @@
-# prime_numbers.py
-# # Mostrar todos los números primos entre 1 y 250 y guardarlos en results.txt
+# desafio.py
+# Mostrar todos los números primos entre 1 y 250 y guardarlos en results.txt
 
 def es_primo(n):
     if n < 2:
